@@ -1,0 +1,32 @@
+{
+  "name": "unified-web-navigator",
+  "version": "1.0.0",
+  "description": "Unified Web Navigator - 一站式网络浏览与数据采集工具",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "node scripts/test.js",
+    "test:functional": "node scripts/test-functional.js",
+    "check-deps": "bash scripts/check-deps.sh",
+    "dev": "ts-node index.ts"
+  },
+  "keywords": [
+    "web-scraper",
+    "browser-automation",
+    "search",
+    "data-collection",
+    "social-media",
+    "scheduler"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.0"
+  },
+  "dependencies": {
+    "turndown": "^7.1.2"
+  }
+}
